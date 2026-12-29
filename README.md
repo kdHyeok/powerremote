@@ -2,6 +2,16 @@
 
 Windows PowerShell에서 저장한 별칭으로 SSH에 접속합니다. 함께 설치되는 Codex 스킬은 명시적으로 요청받은 서버 조회와 명령 실행에 저장 별칭을 사용합니다.
 
+## Codex에 설정 맡기기
+
+Windows에서 로컬 터미널을 사용할 수 있는 Codex에 아래처럼 요청하세요.
+
+> 이거 세팅해줘. https://github.com/kdHyeok/powerremote
+
+설치 요청을 받은 Codex는 아래 **설치** 절차에 따라 저장소 루트의 `Install.ps1`을 실행하세요. 이 스크립트가 현재 Windows 사용자에게 **PowerRemote PowerShell 모듈과 `$powerremote-lookup` Codex 스킬을 함께 설치**합니다.
+
+설치 후 새 PowerShell 7에서 `Get-Command Enter-RemoteSsh -ErrorAction Stop`으로 모듈을 확인하고, 설치 스크립트가 출력한 스킬 경로에 `SKILL.md`가 있는지 확인하세요. 스킬은 새 Codex 세션에서 사용하고, SSH 별칭 등록은 사용자가 접속 정보를 제공하고 요청할 때 진행하세요.
+
 ## 설치
 
 Windows PowerShell 7.4 이상과 Windows OpenSSH Client가 필요합니다. 저장소를 내려받은 뒤 PowerShell 7에서 실행합니다.
