@@ -1,0 +1,8 @@
+profile-*.json
+known-host-*.tmp
+.env
+.env.*
+*.pem
+*.ppk
+id_ed25519
+id_rsa
